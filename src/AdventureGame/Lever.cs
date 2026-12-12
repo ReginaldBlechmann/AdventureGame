@@ -2,13 +2,6 @@ using System;
 
 namespace AdventureGame;
 
-public string Status => IsActivated ? "activated" : "inactive";
-
-public bool TryInteract(out string message)
-{
-    return TryActivate(out message);
-}
-
 public class Lever : IInteractable
 {
 	public string Name { get; }
